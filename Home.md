@@ -1,7 +1,7 @@
 Examples
 
 Vendor side:
-`
+
 {
     "param": "value",
     "param2": {
@@ -9,4 +9,3 @@ Vendor side:
         "param4": "value4"
     }
 }
-`
